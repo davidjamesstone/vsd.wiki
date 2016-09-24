@@ -32,7 +32,5 @@ Scaffold a new vsd project
 
 Start `vsd` and open the link below in your browser.
 `vsd` uses port 3002 by default. 
-Replace `<my-dir>` with the path where you created the project. 
+Replace `<my-dir>` with the path where you created the project.
 
-## Wiki
-[Docs](https://github.com/davidjamesstone/vsd/wiki) are here
