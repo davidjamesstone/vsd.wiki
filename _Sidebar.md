@@ -1,5 +1,5 @@
 # vsd editor
-[[Editor]](Home)
+[[Editor]]
 
 # vsd projects
 [[Home]]
