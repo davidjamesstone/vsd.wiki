@@ -9,14 +9,14 @@ Start by [scaffolding](Scaffold) a new project.
 
 ## Directory structure
 
-- bin
-- config
-- client
-- server
- - public
- - routes
- - views
+- **bin**
+- **config**
+- **client**
+- **server**
+ - **public**
+ - **routes**
+ - **views**
  - manifest.js
-- logs
-- test
+- **logs**
+- **test**
 - index.js
