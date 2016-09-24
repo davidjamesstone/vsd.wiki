@@ -12,7 +12,8 @@ If you'd rather use ES6 or webpack or a different CSS solution though, it is eas
 
 ### Config
 
-Client side javascript should be located in the `client/js` directory and should be validated like [server config] is.
+Client side javascript should be located in the `client/js` directory and should be validated like [server config](https://github.com/davidjamesstone/vsd/wiki/Config) is.
+
 A simple `index.js` entry point file exists.
 
 ### Building
