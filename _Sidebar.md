@@ -1,7 +1,5 @@
 # vsd editor
-[[Quick start]]
-
-[[Config]]
+[[Editor]]
 
 # vsd projects
 [[Home]]
