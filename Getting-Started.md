@@ -9,9 +9,9 @@ Start by [scaffolding](Scaffold) a new project.
 
 ## Directory structure
 
-- **bin** <-- Build tasks go here
-- **config** <-- Contains config files and schema
-- **client** <-- Client-side code resides here
+- **bin** <- Build tasks go here
+- **config** <- Contains config files and schema
+- **client** <- Client-side code resides here
 - **server**
  - **public** <- Static served files go here 
  - **routes** <- This directory holds the routes
