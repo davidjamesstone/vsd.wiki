@@ -1,8 +1,8 @@
 # vsd editor
-[[Editor]]
+[[Home]]
 
 # vsd projects
-[[Home]]
+[[Getting Started]]
 
 [[Scaffold]]
 
