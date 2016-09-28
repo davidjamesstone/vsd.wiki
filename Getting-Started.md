@@ -2,10 +2,16 @@
 
 ## Prerequisites
 - pm2 installed globally
+- A mongodb instance
 
-## Create a new project
+## Clone an example repo
+
+A todo list [example](https://github.com/davidjamesstone/vsd-example-todo)
+
+## Or create a new project
 
 Start by [scaffolding](Scaffold) a new project.
+
 
 ## Directory structure
 
